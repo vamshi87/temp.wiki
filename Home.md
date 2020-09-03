@@ -1,4 +1,4 @@
-package com.sreekanth.restassured;
+
 
 import io.restassured.RestAssured;
 import static io.restassured.RestAssured.given;
@@ -14,7 +14,7 @@ public class RestAssuredBasics {
         RestAssured.baseURI = "????";
 
         //Start giving inputs and validate oupit in given().when().then();
-        given().log().all().queryParam("Key", "qaclick123").header("Content-Type", "application/json")
+        given().log().all().queryParam("Key", "").header("Content-Type", "application/json")
                 .body("{\n" +
                         "    \"location\": {\n" +
                         "        \"lat\": -38.383494,\n" +
